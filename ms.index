@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reebok Zig Kinetica 3</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans scroll-smooth">
+
+  <!-- Header -->
+  <header class="bg-white shadow px-6 py-4 flex justify-between items-center sticky top-0 z-50">
+    <div class="text-2xl font-bold">BR.<span class="text-gray-300">F</span></div>
+    <nav class="space-x-6 text-sm font-medium">
+      <a href="#women" class="hover:text-black text-gray-600">Women</a>
+      <a href="#men" class="hover:text-black text-gray-600">Men</a>
+      <a href="#kids" class="hover:text-black text-gray-600">Kids</a>
+      <a href="#sports" class="hover:text-black text-gray-600">Sports</a>
+      <a href="#brands" class="hover:text-black text-gray-600">Brands</a>
+      <a href="#new" class="hover:text-black text-gray-600">New</a>
+      <a href="#sale" class="text-red-500">Sale</a>
+    </nav>
+    <div class="flex items-center gap-4">
+      <i class="fas fa-shopping-cart text-xl relative cursor-pointer" onclick="alert('Go to cart!')">
+        <span class="absolute -top-2 -right-2 bg-yellow-400 text-xs px-1 rounded-full">4</span>
+      </i>
+      <i class="far fa-heart text-xl cursor-pointer" onclick="alert('Saved to favorites')"></i>
+      <div class="w-8 h-8 rounded-full overflow-hidden">
+        <img src="https://i.pravatar.cc/32" class="w-full h-full object-cover" alt="Profile">
+      </div>
+    </div>
+  </header>
+
+  <!-- Dummy Sections for Anchor Navigation -->
+  <section id="women" class="h-0"></section>
+  <section id="men" class="h-0"></section>
+  <section id="kids" class="h-0"></section>
+  <section id="sports" class="h-0"></section>
+  <section id="brands" class="h-0"></section>
+  <section id="new" class="h-0"></section>
+  <section id="sale" class="h-0"></section>
+
+  <!-- Product Details -->
+  <section class="bg-white max-w-7xl mx-auto mt-8 px-6 py-10 grid grid-cols-1 lg:grid-cols-2 gap-12">
+    <!-- Images -->
+    <div>
+      <div class="border rounded-xl p-4">
+        <img id="mainImg" src="https://tse4.mm.bing.net/th/id/OIP.lHvJ7hkATo2YwaV2vxZuJwHaHa?pid=Api" class="w-full rounded-lg" alt="Main">
+      </div>
+      <div class="mt-4 flex gap-4">
+        <img class="thumb w-20 h-20 object-cover border rounded-lg cursor-pointer" src="https://tse4.mm.bing.net/th/id/OIP.lHvJ7hkATo2YwaV2vxZuJwHaHa?pid=Api" alt="shoe">
+        <img class="thumb w-20 h-20 object-cover border rounded-lg cursor-pointer" src="https://tse2.mm.bing.net/th/id/OIP.-eY2czRFkwDSeKS5TumXcwHaHa?pid=Api" alt="shoe">
+        <img class="thumb w-20 h-20 object-cover border rounded-lg cursor-pointer" src="https://tse1.mm.bing.net/th/id/OIP.wnbuV4q9ZQQOIzuuMpA90AHaHa?pid=Api" alt="shoe">
+        <img class="thumb w-20 h-20 object-cover border rounded-lg cursor-pointer" src="https://tse1.mm.bing.net/th/id/OIP.3SVjeDhO65QGYlUIzsLxfgHaHa?pid=Api" alt="shoe">
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div>
+      <p class="text-sm text-gray-500 font-medium">Reebok</p>
+      <h1 class="text-2xl font-semibold">Shoes Reebok Zig Kinetica 3</h1>
+      <div class="flex items-center gap-2 mt-2 text-sm text-yellow-500">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star text-gray-300"></i>
+        <span class="text-gray-600">(42 reviews)</span>
+      </div>
+      <div class="text-3xl font-bold mt-4">$199.00</div>
+
+      <!-- Colors -->
+      <div class="mt-6">
+        <p class="text-sm mb-1">Color - White</p>
+        <div class="flex gap-2">
+          <div class="w-10 h-10 border rounded-lg bg-gray-200"></div>
+          <div class="w-10 h-10 border rounded-lg bg-white"></div>
+          <div class="w-10 h-10 border rounded-lg bg-black"></div>
+        </div>
+      </div>
+
+      <!-- Sizes -->
+      <div class="mt-6">
+        <p class="text-sm mb-1">Size - EU Men</p>
+        <div class="flex flex-wrap gap-2">
+          <button class="px-4 py-2 border rounded-lg text-sm">40.5</button>
+          <button class="px-4 py-2 border rounded-lg text-sm bg-black text-white">41</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">42</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">43</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">43.5</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">44</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">44.5</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">45</button>
+          <button class="px-4 py-2 border rounded-lg text-sm">46</button>
+        </div>
+        <p class="text-xs text-blue-500 mt-1">Size guide</p>
+      </div>
+
+      <!-- Add to cart -->
+      <div class="flex items-center gap-2 mt-6">
+        <button onclisck="alert('Added to cart!')" class="bg-black text-white px-6 py-3 rounded-lg text-sm flex-1">Add to cart</button>
+        <button onclick="alert('Saved to favorites')" class="w-12 h-12 border rounded-lg flex items-center justify-center text-gray-600"><i class="far fa-heart">Saved to favorites</i></button>
+      </div>
+
+      <p class="text-sm text-gray-500 mt-2">🚚 Free delivery on orders over $30.00</p>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('.thumb').forEach(img => {
+      img.addEventListener('click', e => {
+        document.getElementById('mainImg').src = e.target.src;
+      });
+    });
+  </script>
+</body>
+</html>Saved
